@@ -19,65 +19,84 @@
   { "plate": "JML206", "fleet_number": "G1048" }
   { "plate": "JNZ63", "fleet_number": "G1049" }
   { "plate": "JPK246", "fleet_number": "G1050" }
+  { "plate": "JUG112", "fleet_number": "G1052" },
+  { "plate": "JUG120", "fleet_number": "G1053" }
+  { "plate": "JUT783", "fleet_number": "G1055" }
+  { "plate": "FBW768", "fleet_number": "G2210" }
+  { "plate": "FRR621", "fleet_number": "G2224" }
+  { "plate": "FTY802", "fleet_number": "G2225" }
+  { "plate": "FZF720", "fleet_number": "G2228" }
+  { "plate": "FZF770", "fleet_number": "G2229" }
+  { "plate": "GBT945", "fleet_number": "G2230" }
+  { "plate": "GBT980", "fleet_number": "G2231" }
+  { "plate": "GDK248", "fleet_number": "G2235" }
+  { "plate": "GCN675", "fleet_number": "G2248" }
+  { "plate": "RPF535", "fleet_number": "G3955" }
+  { "plate": "MZC985", "fleet_number": "G5301" }
+  { "plate": "NNT780", "fleet_number": "G5302" }
+  { "plate": "NNT803", "fleet_number": "G5303" }
+  { "plate": "NNT818", "fleet_number": "G5304" }
+  { "plate": "NPW514", "fleet_number": "G5305" }
+  { "plate": "NPW530", "fleet_number": "G5306" }
+  { "plate": "NPW540", "fleet_number": "G5307" }
+
+  { "plate": "NNW267", "fleet_number": "G5308" },
+  { "plate": "NQW218", "fleet_number": "G5309" }
+  { "plate": "NQW197", "fleet_number": "G5310" }
+  { "plate": "PGW11", "fleet_number": "G5311" }
+  { "plate": "PGW19", "fleet_number": "G5312" }
+  { "plate": "PHY45", "fleet_number": "G5313" }
+  { "plate": "PHY73", "fleet_number": "G5314" }
+  { "plate": "NDZ633", "fleet_number": "G5455" }
+  { "plate": "NEQ928", "fleet_number": "G5456" }
+  { "plate": "NEQ930", "fleet_number": "G5458" }
+  { "plate": "NEQ931", "fleet_number": "G5459" }
+  { "plate": "NEQ932", "fleet_number": "G5460" }
+  { "plate": "NEQ933", "fleet_number": "G5461" }
+  { "plate": "NEQ934", "fleet_number": "G5462" }
+  { "plate": "NEQ935", "fleet_number": "G5463" }
+  { "plate": "NEQ936", "fleet_number": "G5464" }
+  { "plate": "NEQ944", "fleet_number": "G5465" }
+  { "plate": "NEQ959", "fleet_number": "G5466" }
+  { "plate": "JNZ63", "fleet_number": "G1049" }
+  { "plate": "JPK246", "fleet_number": "G1050" }
+  { "plate": "JUG112", "fleet_number": "G1052" },
+  { "plate": "JUG120", "fleet_number": "G1053" }
+  { "plate": "JUT783", "fleet_number": "G1055" }
+  { "plate": "FBW768", "fleet_number": "G2210" }
+  { "plate": "FRR621", "fleet_number": "G2224" }
+  { "plate": "FTY802", "fleet_number": "G2225" }
+  { "plate": "FZF720", "fleet_number": "G2228" }
+  { "plate": "FZF770", "fleet_number": "G2229" }
+  { "plate": "GBT945", "fleet_number": "G2230" }
+  { "plate": "GBT980", "fleet_number": "G2231" }
+  { "plate": "GDK248", "fleet_number": "G2235" }
+  { "plate": "GCN675", "fleet_number": "G2248" }
+  { "plate": "RPF535", "fleet_number": "G3955" }
+  { "plate": "MZC985", "fleet_number": "G5301" }
+  { "plate": "NNT780", "fleet_number": "G5302" }
+  { "plate": "NNT803", "fleet_number": "G5303" }
+  { "plate": "NNT818", "fleet_number": "G5304" }
+  { "plate": "NPW514", "fleet_number": "G5305" }
+  { "plate": "NPW530", "fleet_number": "G5306" }
+  { "plate": "NPW540", "fleet_number": "G5307" }
 ]
 
-G1052	JUG112	MAN 18.290	7ABA940023AD01575	Designline Enviroline		2016	B45DW	Metro
-G1053	JUG120	MAN 18.290	7ABA940024AD01576	Designline Enviroline		2016	B45DW	Metro
-G1055	JUT783	MAN 18.290	7ABA940053AD01588	Designline Enviroline		2016	B45DW	Metro
-G2210	FBW768	MAN 16.240	7ABA800767AD01442	Designline Enviroline		2009	B37DW	Metro
-ex (210) FBW768, Leopard Coachlines Ltd, Christchurch.
-G2224	FRR621	MAN 16.240	7ABA800833AD01473	Designline Enviroline		2011	B37DW	Metro
-ex (224) FRR621, Leopard Coachlines Ltd, Christchurch.
-G2225	FTY802	MAN 16.240	7ABA800849AD01478	Designline Enviroline		2011	B37DW	Metro
-ex (225) FTY802, Leopard Coachlines Ltd, Christchurch.
-G2228	FZF720	MAN 18.280	7ABA800718AD01394	Designline Enviroline		2011	B45DW	Metro
-ex (228) FZF720, Leopard Coachlines Ltd, Christchurch.
-G2229	FZF770	MAN 18.280	7ABA800737AD01398	Designline Enviroline		2011	B45DW	Metro
-ex (229) FZF770, Leopard Coachlines Ltd, Christchurch.
-G2230	GBT945	MAN 18.280	7ABA800685AD01447	Designline Enviroline		2011	B45DW	Metro
-ex (230) GBT945, Leopard Coachlines Ltd, Christchurch.
-G2231	GBT980	MAN 18.280	7ABA800686AD01448	Designline Enviroline		2011	B45DW	Metro
-ex (231) GBT980, Leopard Coachlines Ltd, Christchurch.
-G2235	GDK248	MAN 16.240	7ABA800930AD01498	Designline Enviroline		2011	B37DW	Metro
-ex (235) GDK248, Leopard Coachlines Ltd, Christchurch.
-G2248	GCN675	MAN 18.280	7ABA800762AD01450	Designline Enviroline		2011	B45DW	Metro
-ex (248) GCN675, Leopard Coachlines Ltd, Christchurch.
-G3955	RPF535	Geely C12DD	LMPLJMLK2SB312627	Geely		2025	H55/21DW	Metro
-G5301	MZC985	MAN 14.250	7ABA800781AD01746	GBV NZ Enviroline		2020	B33DW	Metro
-G5302	NNT780	MAN 14.250	7ABA801192AD01775	GBV NZ Enviroline		2021	B33DW	Metro
-G5303	NNT803	MAN 14.250	7ABA801193AD01776	GBV NZ Enviroline		2021	B33DW	Metro
-G5304	NNT818	MAN 14.250	7ABA801194AD01777	GBV NZ Enviroline		2021	B33DW	Metro
-G5305	NPW514	MAN 14.250	7ABA801195AD01778	GBV NZ Enviroline		2021	B33DW	Metro
-G5306	NPW530	MAN 14.250	7ABA801196AD01779	GBV NZ Enviroline		2021	B33DW	Metro
-G5307	NPW540	MAN 14.250	7ABA801197AD01780	GBV NZ Enviroline		2021	B33DW	Metro
-G5308	NNW267	MAN 14.250	7ABA801198AD01781	GBV NZ Enviroline		2021	B33DW	Metro
-G5309	NQW218	MAN 14.250	7ABA801199AD01782	GBV NZ Enviroline		2021	B33DW	Metro
-G5310	NQW197	MAN 14.250	7ABA801120AD01783	GBV NZ Enviroline		2021	B33DW	Metro
-G5311	PGW11	MAN 14.250	7ABA801201AD01794	GBV NZ Enviroline		2022	B33DW	Metro
-G5312	PGW19	MAN 14.250	7ABA801202AD01795	GBV NZ Enviroline		2022	B33DW	Metro
-G5313	PHY45	MAN 14.250	7ABA801203AD01796	GBV NZ Enviroline		2022	B33DW	Metro
-G5314	PHY73	MAN 14.250	7ABA801204AD01797	GBV NZ Enviroline		2022	B33DW	Metro
-G5455	NDZ633	MAN 18.290	7ABA940189AD01750	GBV NZ Enviroline		2020	B41DW	Metro
-G5456	NEQ928	MAN 18.290	7ABA940190AD01751	GBV NZ Enviroline		2021	B41DW	Metro
-G5458	NEQ930	MAN 18.290	7ABA940192AD01753	GBV NZ Enviroline		2021	B41DW	Metro
-G5459	NEQ931	MAN 18.290	7ABA940193AD01754	GBV NZ Enviroline		2021	B41DW	Metro
-G5460	NEQ932	MAN 18.290	7ABA940194AD01755	GBV NZ Enviroline		2021	B41DW	Metro
-G5461	NEQ933	MAN 18.290	7ABA940195AD01756	GBV NZ Enviroline		2021	B41DW	Metro
-G5462	NEQ934	MAN 18.290	7ABA940196AD01757	GBV NZ Enviroline		2021	B41DW	Metro
-G5463	NEQ935	MAN 18.290	7ABA940197AD01758	GBV NZ Enviroline		2021	B41DW	Metro
-G5464	NEQ936	MAN 18.290	7ABA940198AD01759	GBV NZ Enviroline		2021	B41DW	Metro
-G5465	NEQ944	MAN 18.290	7ABA940199AD01760	GBV NZ Enviroline		2021	B41DW	Metro
-G5466	NEQ959	MAN 18.290	7ABA940200AD01761	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940193AD01754	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940194AD01755	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940195AD01756	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940196AD01757	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940197AD01758	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940198AD01759	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940199AD01760	GBV NZ Enviroline		2021	B41DW	Metro
+		MAN 18.290	7ABA940200AD01761	GBV NZ Enviroline		2021	B41DW	Metro
 G5467	NEK694	MAN 18.290	7ABA940201AD01762	GBV NZ Enviroline		2021	B41DW	Metro
-G5468	NLT884	MAN 18.290	7ABA940202AD01763	GBV NZ Enviroline		2021	B41DW	Metro
-ex NGR226.
+G5468	NLT884
 G5469	NEQ978	MAN 18.290	7ABA940203AD01764	GBV NZ Enviroline		2021	B41DW	Metro
-G5470	NLT885	MAN 18.290	7ABA940204AD01765	GBV NZ Enviroline		2021	B41DW	Metro
-ex NGR254.
+G5470	NLT885
 G8911	NMK305	Global Bus Ventures G2-EV	7DL37SEA8MR009424	GBV NZ		2021	B34DW	Orbiter
 G8912	NMN426	Global Bus Ventures G2-EV	7DL37SEA0MR009426	GBV NZ		2021	B34DW	Orbiter
-G8913	NMN435	Global Bus Ventures G2-EV	7DL37SEA1MR009427	GBV NZ		2021	B34DW	Orbiter
-Electric bus used to trial on Otago Regional Council Orbus services 09-10/2021.
+G8913	NMN435
 G8914	NNT760	Global Bus Ventures G2-EV	7DL37SEA9MR009425	GBV NZ		2021	B34DW	Orbiter
 G8915	NLT813	Yutong ZK6128BEVG (E12)	LZYTMGEW0M1000706	Yutong		2021	B34DW	OrbiterTaonga
 G8916	NLT814	Yutong ZK6128BEVG (E12)	LZYTMGEW9M1000705	Yutong		2021	B34DW	OrbiterTaonga
@@ -103,10 +122,7 @@ G8935	NYN955	Yutong ZK6128BEVG (E12)	LZYTMGEW8M1018628	Yutong		2021	B34DW	Metro
 G8957	QRA697	Geely C13ENZ	LMPLJMKK7RB310254	Geely		2024	B39DW	OrbiterTaonga
 G8958	QRG113	Geely C13ENZ	LMPLJMKK5RB310253	Geely		2024	B39DW	OrbiterTaonga
 G8973	QSA555	Geely C13ENZ	LMPLJMKK4RB310275	Geely		2024	B39DW	Metro
-NB4026	GAS7	Alexander Dennis Enviro200	SFD6F3BR5BGY62246	Kiwi Bus / ADL		2011	B37DW	Green
-Orbiter banker bus operations.
-NB4034	GAW380	Alexander Dennis Enviro200	SFD6F3BR5BGY62280	Kiwi Bus / ADL		2011	B37DW	Green
-Orbiter banker bus operations.
-NB4035	GBH144	Alexander Dennis Enviro200	SFD6F3BR5BGY62288	Kiwi Bus / ADL		2011	B37DW	Green
-Orbiter banker bus operations.
-NB4036	GBH158"
+NB4026	GAS7
+NB4034	GAW380
+NB4035	GBH144
+NB4036	GBH158
