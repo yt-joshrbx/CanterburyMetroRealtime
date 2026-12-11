@@ -1,5 +1,5 @@
 [
-  { "plate": "HKF947", "fleet_number": "G1021" },
+  { "plate": "HKF947", "fleet_number": "G1021" }
   { "plate": "HLB844", "fleet_number": "G1022" }
   { "plate": "HLW802", "fleet_number": "G1023" }
   { "plate": "HLB891", "fleet_number": "G1024" }
@@ -19,7 +19,7 @@
   { "plate": "JML206", "fleet_number": "G1048" }
   { "plate": "JNZ63", "fleet_number": "G1049" }
   { "plate": "JPK246", "fleet_number": "G1050" }
-  { "plate": "JUG112", "fleet_number": "G1052" },
+  { "plate": "JUG112", "fleet_number": "G1052" }
   { "plate": "JUG120", "fleet_number": "G1053" }
   { "plate": "JUT783", "fleet_number": "G1055" }
   { "plate": "FBW768", "fleet_number": "G2210" }
@@ -39,8 +39,7 @@
   { "plate": "NPW514", "fleet_number": "G5305" }
   { "plate": "NPW530", "fleet_number": "G5306" }
   { "plate": "NPW540", "fleet_number": "G5307" }
-
-  { "plate": "NNW267", "fleet_number": "G5308" },
+  { "plate": "NNW267", "fleet_number": "G5308" }
   { "plate": "NQW218", "fleet_number": "G5309" }
   { "plate": "NQW197", "fleet_number": "G5310" }
   { "plate": "PGW11", "fleet_number": "G5311" }
@@ -58,71 +57,40 @@
   { "plate": "NEQ936", "fleet_number": "G5464" }
   { "plate": "NEQ944", "fleet_number": "G5465" }
   { "plate": "NEQ959", "fleet_number": "G5466" }
-  { "plate": "JNZ63", "fleet_number": "G1049" }
-  { "plate": "JPK246", "fleet_number": "G1050" }
-  { "plate": "JUG112", "fleet_number": "G1052" },
-  { "plate": "JUG120", "fleet_number": "G1053" }
-  { "plate": "JUT783", "fleet_number": "G1055" }
-  { "plate": "FBW768", "fleet_number": "G2210" }
-  { "plate": "FRR621", "fleet_number": "G2224" }
-  { "plate": "FTY802", "fleet_number": "G2225" }
-  { "plate": "FZF720", "fleet_number": "G2228" }
-  { "plate": "FZF770", "fleet_number": "G2229" }
-  { "plate": "GBT945", "fleet_number": "G2230" }
-  { "plate": "GBT980", "fleet_number": "G2231" }
-  { "plate": "GDK248", "fleet_number": "G2235" }
-  { "plate": "GCN675", "fleet_number": "G2248" }
-  { "plate": "RPF535", "fleet_number": "G3955" }
-  { "plate": "MZC985", "fleet_number": "G5301" }
-  { "plate": "NNT780", "fleet_number": "G5302" }
-  { "plate": "NNT803", "fleet_number": "G5303" }
-  { "plate": "NNT818", "fleet_number": "G5304" }
-  { "plate": "NPW514", "fleet_number": "G5305" }
-  { "plate": "NPW530", "fleet_number": "G5306" }
-  { "plate": "NPW540", "fleet_number": "G5307" }
+  { "plate": "NEK694", "fleet_number": "G5467" }
+  { "plate": "NLT884", "fleet_number": "G5468" }
+  { "plate": "NEQ978", "fleet_number": "G5469" }
+  { "plate": "NLT885", "fleet_number": "G5470" }
+  { "plate": "NMK305", "fleet_number": "G8911" }
+  { "plate": "NMN426", "fleet_number": "G8912" }
+  { "plate": "NMN435", "fleet_number": "G8913" }
+  { "plate": "NNT760", "fleet_number": "G8914" }
+  { "plate": "NLT813", "fleet_number": "G8915" }
+  { "plate": "NLT814", "fleet_number": "G8916" }
+  { "plate": "NLT815", "fleet_number": "G8917" }
+  { "plate": "NWR671", "fleet_number": "G8918" }
+  { "plate": "NWR669", "fleet_number": "G8919" }
+  { "plate": "NWR666", "fleet_number": "G8920" }
+  { "plate": "NWR660", "fleet_number": "G8921" }
+  { "plate": "NWR663", "fleet_number": "G8922" }
+  { "plate": "NWR672", "fleet_number": "G8923" }
+  { "plate": "NWR661", "fleet_number": "G8924" }
+  { "plate": "NWR662", "fleet_number": "G8925" }
+  { "plate": "NWR673", "fleet_number": "G8926" }
+  { "plate": "NWR664", "fleet_number": "G8927" }
+  { "plate": "NWR668", "fleet_number": "G8928" }
+  { "plate": "NWR665", "fleet_number": "G8929" }
+  { "plate": "NWR670", "fleet_number": "G8930" }
+  { "plate": "NWR667", "fleet_number": "G8931" }
+  { "plate": "NYN957", "fleet_number": "G8932" }
+  { "plate": "NYN956", "fleet_number": "G8933" }
+  { "plate": "NYN954", "fleet_number": "G8934" }
+  { "plate": "NYN955", "fleet_number": "G8935" }
+  { "plate": "QRA697", "fleet_number": "G8957" }
+  { "plate": "QRG113", "fleet_number": "G8958" }
+  { "plate": "QSA555", "fleet_number": "G8973" }
+  { "plate": "GAS7", "fleet_number": "NB4026" }
+  { "plate": "GAW380", "fleet_number": "NB4034" }
+  { "plate": "GBH144", "fleet_number": "NB4035" }
+  { "plate": "GBH158", "fleet_number": "NB4036" }
 ]
-
-		MAN 18.290	7ABA940193AD01754	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940194AD01755	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940195AD01756	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940196AD01757	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940197AD01758	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940198AD01759	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940199AD01760	GBV NZ Enviroline		2021	B41DW	Metro
-		MAN 18.290	7ABA940200AD01761	GBV NZ Enviroline		2021	B41DW	Metro
-G5467	NEK694	MAN 18.290	7ABA940201AD01762	GBV NZ Enviroline		2021	B41DW	Metro
-G5468	NLT884
-G5469	NEQ978	MAN 18.290	7ABA940203AD01764	GBV NZ Enviroline		2021	B41DW	Metro
-G5470	NLT885
-G8911	NMK305	Global Bus Ventures G2-EV	7DL37SEA8MR009424	GBV NZ		2021	B34DW	Orbiter
-G8912	NMN426	Global Bus Ventures G2-EV	7DL37SEA0MR009426	GBV NZ		2021	B34DW	Orbiter
-G8913	NMN435
-G8914	NNT760	Global Bus Ventures G2-EV	7DL37SEA9MR009425	GBV NZ		2021	B34DW	Orbiter
-G8915	NLT813	Yutong ZK6128BEVG (E12)	LZYTMGEW0M1000706	Yutong		2021	B34DW	OrbiterTaonga
-G8916	NLT814	Yutong ZK6128BEVG (E12)	LZYTMGEW9M1000705	Yutong		2021	B34DW	OrbiterTaonga
-G8917	NLT815	Yutong ZK6128BEVG (E12)	LZYTMGEW2M1000707	Yutong		2021	B34DW	OrbiterTaonga
-G8918	NWR671	Yutong ZK6128BEVG (E12)	LZYTMGEWXM1018629	Yutong		2021	B34DW	OrbiterTaonga
-G8919	NWR669	Yutong ZK6128BEVG (E12)	LZYTMGEW6M1018630	Yutong		2021	B34DW	OrbiterTaonga
-G8920	NWR666	Yutong ZK6128BEVG (E12)	LZYTMGEW8M1018631	Yutong		2021	B34DW	OrbiterTaonga
-G8921	NWR660	Yutong ZK6128BEVG (E12)	LZYTMGEWXM1018632	Yutong		2021	B34DW	OrbiterTaonga
-G8922	NWR663	Yutong ZK6128BEVG (E12)	LZYTMGEW1M1018633	Yutong		2021	B34DW	OrbiterTaonga
-G8923	NWR672	Yutong ZK6128BEVG (E12)	LZYTMGEW3M1018634	Yutong		2021	B34DW	OrbiterTaonga
-G8924	NWR661	Yutong ZK6128BEVG (E12)	LZYTMGEW5M1018635	Yutong		2021	B34DW	OrbiterTaonga
-G8925	NWR662	Yutong ZK6128BEVG (E12)	LZYTMGEW7M1018636	Yutong		2021	B34DW	OrbiterTaonga
-G8926	NWR673	Yutong ZK6128BEVG (E12)	LZYTMGEW9M1018637	Yutong		2021	B34DW	OrbiterTaonga
-G8927	NWR664	Yutong ZK6128BEVG (E12)	LZYTMGEW0M1018638	Yutong		2021	B34DW	OrbiterTaonga
-G8928	NWR668	Yutong ZK6128BEVG (E12)	LZYTMGEW5M1018621	Yutong		2021	B34DW	Metro
-G8929	NWR665	Yutong ZK6128BEVG (E12)	LZYTMGEW7M1018622	Yutong		2021	B34DW	Metro
-G8930	NWR670	Yutong ZK6128BEVG (E12)	LZYTMGEW9M1018623	Yutong		2021	B34DW	Metro
-G8931	NWR667	Yutong ZK6128BEVG (E12)	LZYTMGEW0M1018624	Yutong		2021	B34DW	Metro
-G8932	NYN957	Yutong ZK6128BEVG (E12)	LZYTMGEW2M1018625	Yutong		2021	B34DW	Metro
-G8933	NYN956	Yutong ZK6128BEVG (E12)	LZYTMGEW4M1018626	Yutong		2021	B34DW	Metro
-G8934	NYN954	Yutong ZK6128BEVG (E12)	LZYTMGEW6M1018627	Yutong		2021	B34DW	Metro
-G8935	NYN955	Yutong ZK6128BEVG (E12)	LZYTMGEW8M1018628	Yutong		2021	B34DW	Metro
-G8957	QRA697	Geely C13ENZ	LMPLJMKK7RB310254	Geely		2024	B39DW	OrbiterTaonga
-G8958	QRG113	Geely C13ENZ	LMPLJMKK5RB310253	Geely		2024	B39DW	OrbiterTaonga
-G8973	QSA555	Geely C13ENZ	LMPLJMKK4RB310275	Geely		2024	B39DW	Metro
-NB4026	GAS7
-NB4034	GAW380
-NB4035	GBH144
-NB4036	GBH158
