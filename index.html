@@ -429,6 +429,21 @@
             return vehicleLabel;
         }
 
+        function getHomeDepot(vehicle) {
+            var vehicleLabel = '';
+            if (vehicle && vehicle.label) {
+                vehicleLabel = String(vehicle.label).trim();
+            } else if (vehicle && vehicle.vehicle && vehicle.vehicle.label) {
+                vehicleLabel = String(vehicle.vehicle.label).trim();
+            }
+
+            var match = plates.find(function (item) {
+                return item && item.plate && String(item.plate).trim() === vehicleLabel;
+            });
+
+            return match && match.depot ? match.depot : 'Unknown';
+        }
+
         async function loadRoutes() {
             await loadPlateLookup();
             console.warn('No static route feed configured for this MetroInfo API. Continuing with realtime vehicle positions only.');
@@ -522,10 +537,12 @@
 
                     var occupancyStatus = vehicle.occupancy_status || 0;
                     var fleetNumber = getFleetNumber(vehicle);
+                    var homeDepot = getHomeDepot(vehicle);
                     var tooltipHtml = desc +
                         "Speed: " + marker.speed + " km/h<br>" +
                         "Occupancy: " + (occupancy[occupancyStatus] || "Unknown") + "<br>" +
                         "Fleet number: " + fleetNumber + "<br>" +
+                        "Home depot: " + homeDepot + "<br>" +
                         "Bike Enabled: <span id='bike_allowed-" + sid + "'>Unknown</span><br>" +
                         "Accessibility: <span id='accessibility-" + sid + "'>Unknown</span>";
                     
