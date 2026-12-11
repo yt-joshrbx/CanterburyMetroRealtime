@@ -217,5 +217,16 @@
   { "plate": "MEK801", "fleet_number": "RT2501", "depot": "Christchurch - Central" },
   { "plate": "MEK802", "fleet_number": "RT2502", "depot": "Christchurch - Central" },
   { "plate": "MEK803", "fleet_number": "RT2503", "depot": "Christchurch - Central" },
-  { "plate": "EDE851", "fleet_number": "RT2711", "depot": "Christchurch - Central" }
+  { "plate": "EDE851", "fleet_number": "RT2711", "depot": "Christchurch - Central" },
+  { "plate": "PMK53", "fleet_number": "RT3123", "depot": "Christchurch - Central" },
+  { "plate": "QSZ343", "fleet_number": "RT4001", "depot": "Christchurch - Central" },
+  { "plate": "QSJ160", "fleet_number": "RT4002", "depot": "Christchurch - Central" },
+  { "plate": "QWC87", "fleet_number": "RT4003", "depot": "Christchurch - Central" },
+  { "plate": "RED936", "fleet_number": "RT4004", "depot": "Christchurch - Central" },
+  { "plate": "REY370", "fleet_number": "RT4005", "depot": "Christchurch - Central" },
+  { "plate": "FZQ841", "fleet_number": "RT9795", "depot": "Christchurch - Central" },
+  { "plate": "FZQ847", "fleet_number": "RT9796", "depot": "Christchurch - Central" },
+  { "plate": "FZQ848", "fleet_number": "RT9797", "depot": "Christchurch - Central" },
+  { "plate": "FZQ849", "fleet_number": "RT9798", "depot": "Christchurch - Central" },
+  { "plate": "GDZ147", "fleet_number": "RT9799", "depot": "Christchurch - Central" }
 ]
