@@ -481,8 +481,9 @@
                     activeIds[String(id)] = true;
 
                     var position = vehicle.position;
-                    var label = vehicle.vehicle && vehicle.vehicle.label ? vehicle.vehicle.label : ("Vehicle " + id);
-                    var desc = "<b>" + label + "</b><br>";
+                    var licensePlate = vehicle.vehicle && vehicle.vehicle.label ? vehicle.vehicle.label : ("Vehicle " + id);
+                    var fleetNumber = getFleetNumber(vehicle);
+                    var desc = "<b>" + fleetNumber + "</b><br>";
                     var layer = layers['null'];
                     var marker = markers[id];
                     var routeType = null;
@@ -536,16 +537,16 @@
                     marker.speed = Math.round(position.speed || 0);
 
                     var occupancyStatus = vehicle.occupancy_status || 0;
-                    var fleetNumber = getFleetNumber(vehicle);
                     var homeDepot = getHomeDepot(vehicle);
                     var tooltipHtml = desc +
                         "Speed: " + marker.speed + " km/h<br>" +
                         "Occupancy: " + (occupancy[occupancyStatus] || "Unknown") + "<br>" +
-                        "Fleet Number: " + fleetNumber + "<br>" +
+                        "License Plate: " + licensePlate + "<br>" +
                         "Depot: " + homeDepot + "<br>" +
                         "Bike Enabled: <span id='bike_allowed-" + sid + "'>Unknown</span><br>" +
                         "Accessibility: <span id='accessibility-" + sid + "'>Unknown</span>";
                     
+                    marker.options.desc = desc + "License Plate: " + licensePlate + "<br>";
                     marker.bindTooltip(tooltipHtml);
                     marker.occupancy_status = occupancyStatus;
                     updateMarkerColour(marker);
