@@ -22,7 +22,7 @@
   { "plate": "JUG112", "fleet_number": "G1052" },
   { "plate": "JUG120", "fleet_number": "G1053" },
   { "plate": "JUT783", "fleet_number": "G1055" },
-  { "plate": "FBW768", "fleet_number": "G2210" },
+  { "plate": "FBW768", "fleet_number": "G2210", "depot": "Christchurch - Maces" },
   { "plate": "FRR621", "fleet_number": "G2224" },
   { "plate": "FTY802", "fleet_number": "G2225" },
   { "plate": "FZF720", "fleet_number": "G2228" },
