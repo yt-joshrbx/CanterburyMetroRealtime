@@ -228,55 +228,41 @@
   { "plate": "FZQ847", "fleet_number": "RT9796", "depot": "Christchurch - Central" },
   { "plate": "FZQ848", "fleet_number": "RT9797", "depot": "Christchurch - Central" },
   { "plate": "FZQ849", "fleet_number": "RT9798", "depot": "Christchurch - Central" },
-  { "plate": "GDZ147", "fleet_number": "RT9799", "depot": "Christchurch - Central" }
+  { "plate": "GDZ147", "fleet_number": "RT9799", "depot": "Christchurch - Central" },
+  { "plate": "EYL485", "fleet_number": "RT360", "depot": "Christchurch - Central" },
+  { "plate": "EZF428", "fleet_number": "RT363", "depot": "Christchurch - Central" },
+  { "plate": "EZF431", "fleet_number": "RT365", "depot": "Christchurch - Central" },
+  { "plate": "EZF435", "fleet_number": "RT368", "depot": "Christchurch - Rangiora" },
+  { "plate": "EZF437", "fleet_number": "RT372", "depot": "Christchurch - Central" },
+  { "plate": "EZF440", "fleet_number": "RT376", "depot": "Christchurch - Central" },
+  { "plate": "EZW165", "fleet_number": "RT411", "depot": "Christchurch - Central" },
+  { "plate": "EYL496", "fleet_number": "RT447", "depot": "Christchurch - Central" },
+  { "plate": "EYL492", "fleet_number": "RT454", "depot": "Christchurch - Central" },
+  { "plate": "GSQ273", "fleet_number": "RT640", "depot": "Christchurch - Central" },
+  { "plate": "HSM963", "fleet_number": "RT641", "depot": "Christchurch - Central" },
+  { "plate": "CEK72", "fleet_number": "RT642", "depot": "Christchurch - Central" },
+  { "plate": "CSK566", "fleet_number": "RT686", "depot": "Christchurch - Central" },
+  { "plate": "CSK568", "fleet_number": "RT688", "depot": "Christchurch - Central" },
+  { "plate": "CSK572", "fleet_number": "RT689", "depot": "Christchurch - Central" },
+  { "plate": "CSK577", "fleet_number": "RT690", "depot": "Christchurch - Central" },
+  { "plate": "CSK578", "fleet_number": "RT691", "depot": "Christchurch - Central" },
+  { "plate": "CST627", "fleet_number": "RT695", "depot": "Christchurch - Central" },
+  { "plate": "CST631", "fleet_number": "RT696", "depot": "Christchurch - Central" },
+  { "plate": "CST635", "fleet_number": "RT697", "depot": "Christchurch - Central" },
+  { "plate": "CTA873", "fleet_number": "RT698", "depot": "Christchurch - Central" },
+  { "plate": "CTA875", "fleet_number": "RT699", "depot": "Christchurch - Central" },
+  { "plate": "EMK723", "fleet_number": "RT840", "depot": "Christchurch - Central" },
+  { "plate": "EMK724", "fleet_number": "RT841", "depot": "Christchurch - Central" },
+  { "plate": "EMK731", "fleet_number": "RT842", "depot": "Christchurch - Central" },
+  { "plate": "EMK725", "fleet_number": "RT843", "depot": "Christchurch - Central" },
+  { "plate": "EMK733", "fleet_number": "RT844", "depot": "Christchurch - Central" },
+  { "plate": "EMK732", "fleet_number": "RT845", "depot": "Christchurch - Central" },
+  { "plate": "EMK748", "fleet_number": "RT846", "depot": "Christchurch - Central" },
+  { "plate": "EMK750", "fleet_number": "RT847", "depot": "Christchurch - Central" },
+  { "plate": "EMK749", "fleet_number": "RT848", "depot": "Christchurch - Central" },
+  { "plate": "EMK751", "fleet_number": "RT849", "depot": "Christchurch - Rangiora" },
+  { "plate": "EAE548", "fleet_number": "RT1085", "depot": "Christchurch - Central" },
+  { "plate": "FGU279", "fleet_number": "RT1092", "depot": "Christchurch - Central" },
+  { "plate": "BGS105", "fleet_number": "RT1429", "depot": "Christchurch - Rangiora" },
+  { "plate": "BGS115", "fleet_number": "RT1430", "depot": "Christchurch - Central" }
 ]
-360	EYL485	Scania K230UB4	YS2K4X20001863405	Kiwi Bus Builders		2009	B47DW	Metro
-363	EZF428	Scania K230UB4	YS2K4X20001863549	Kiwi Bus Builders		2009	B47DW	Metro
-365	EZF431	Scania K230UB4	YS2K4X20001863720	Kiwi Bus Builders		2009	B47DW	Metro
-368	EZF435	Scania K230UB4	YS2K4X20001863761	Kiwi Bus Builders		2009	B47DW	Metro
-Based in Rangiora.
-372	EZF437	Scania K230UB4	YS2K4X20001863745	Kiwi Bus Builders		2009	B47DW	Metro
-376	EZF440	Scania K230UB4	YS2K4X20001863917	Kiwi Bus Builders		2009	B47DW	Metro
-411	EZW165	Scania K230UB4	YS2K4X20001863837	Kiwi Bus Builders		2009	B47DW	Metro
-447	EYL496	Scania K230UB4	YS2K4X20001863395	Kiwi Bus Builders		2009	B47DW	Metro
-454	EYL492	Scania K230UB4	YS2K4X20001863527	Kiwi Bus Builders		2009	B47DW	Metro
-640	GSQ273
-641	HSM963
-642	CEK72	MAN 12.223	7ABA800229AD00889	Designline		2004	B43FW	Metro
-686	CSK566	MAN 12.223	7ABA800369AD01029	Designline		2005	B45FW	Metro
-688	CSK568	MAN 12.223	7ABA800371AD01031	Designline		2005	B45FW	Metro
-689	CSK572	MAN 12.223	7ABA800372AD01032	Designline		2005	B45FW	Metro
-690	CSK577	MAN 12.223	7ABA800373AD01033	Designline		2005	B45FW	Metro
-691	CSK578	MAN 12.223	7ABA800374AD01034	Designline		2005	B45FW	Metro
-695	CST627	MAN 12.223	7ABA800376AD01038	Designline		2005	B45FW	Metro
-696	CST631	MAN 12.223	7ABA800379AD01039	Designline		2005	B45FW	Metro
-697	CST635	MAN 12.223	7ABA800380AD01040	Designline		2005	B45FW	Metro
-698	CTA873	MAN 12.223	7ABA800381AD01041	Designline		2005	B45FW	Metro
-699	CTA875	MAN 12.223	7ABA800382AD01042	Designline		2005	B45FW	Metro
-840	EMK723
-841	EMK724
-842	EMK731	MAN 16.240	7ABA800577AD01241	Designline		2008	B42DW	Metro
-ex (1003) EMK731, North City Bus Ltd (NorthBus), Whangarei.
-843	EMK725	MAN 16.240	7ABA800578AD01242	Designline		2008	B42DW	Metro
-ex (1004) EMK725, North City Bus Ltd (NorthBus), Whangarei.
-844	EMK733	MAN 16.240	7ABA800579AD01243	Designline		2008	B42DW	Metro
-ex (1005) EMK733, North City Bus Ltd (NorthBus), Whangarei.
-845	EMK732	MAN 16.240	7ABA800580AD01244	Designline		2008	B45FW	Metro
-ex (1006) EMK732, North City Bus Ltd (NorthBus), Whangarei.
-846	EMK748	MAN 16.240	7ABA800624AD01265	Designline		2008	B45FW	Metro
-ex (1007) EMK748, North City Bus Ltd (NorthBus), Whangarei.
-847	EMK750	MAN 16.240	7ABA800625AD01266	Designline		2008	B42DW	Metro
-ex (1008) EMK750, North City Bus Ltd (NorthBus), Whangarei.
-848	EMK749	MAN 16.240	7ABA800668AD01267	Designline		2008	B42DW	Metro
-ex (1009) EMK749, North City Bus Ltd (NorthBus), Whangarei.
-849	EMK751	MAN 16.240	7ABA800669AD01268	Designline		2008	B42DW	Metro
-Based in Rangiora.
-ex (1010) EMK751, North City Bus Ltd (NorthBus), Whangarei.
-1085	EAE548	MAN 16.223	7ABA800530AD01182	Designline		2007	B39DW	Metro
-ex (10) EAE548, Remarkable New Zealand Ltd (Connectabus), Queenstown.
-1092	FGU279	BCI PK6120 Citirider	LSFC13083AC005591	BCI		2010	B45FW	Metro
-ex (19) FGU279, Remarkable New Zealand Ltd (Connectabus), Queenstown.
-1429	BGS105	MAN 17.223	7ABA800125AD00785	Designline		2003	B53FW	Metro
-Based in Rangiora.
-ex (55) BGS105, Birkenhead Transport Ltd, Birkenhead, Auckland.
-1430	BGS115
